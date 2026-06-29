@@ -1,0 +1,32 @@
+fastapi==0.115.13
+uvicorn[standard]==0.34.0
+sse-starlette==2.2.1
+pydantic-settings==2.7.1
+
+# LLM
+langchain==1.0.0
+langchain-groq==1.1.2
+
+# Vector store
+pinecone-client==6.0.0
+
+# Embeddings & re-ranking
+sentence-transformers==3.4.1
+
+# BM25
+rank-bm25==0.2.2
+
+# Cache
+redis==5.2.1
+
+# Scraping
+httpx==0.28.1
+beautifulsoup4==4.12.3
+lxml==6.0.2
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.3
+
+# Numpy (used by cache)
+numpy
